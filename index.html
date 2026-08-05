@@ -5,6 +5,140 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nossos momentos - Feliz um ano de namoro</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Estilos simples para a tela de login */
+    .login-container {
+      max-width: 350px;
+      margin: 100px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      font-family: sans-serif;
+    }
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .login-container button:hover {
+      background-color: #d81b60;
+    }
+    #mensagem-erro {
+      color: red;
+      font-size: 14px;
+      margin-top: 10px;
+      display: none;
+    }
+    .escondido {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TELA DE LOGIN -->
+  <div id="tela-login" class="login-container">
+    <h2>Nosso Cantinho ❤️</h2>
+    <p>Digite a senha para acessar nossos momentos:</p>
+    <form id="form-login">
+      <input type="password" id="senha" placeholder="Sua Senha" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="mensagem-erro">Senha incorreta! Tente novamente.</p>
+  </div>
+
+  <!-- CONTEÚDO DO SITE (FICA OCULTO ATÉ FAZER LOGIN) -->
+  <div id="conteudo-site" class="escondido">
+    <header class="topo">
+      <h1>Meu Site</h1>
+      <p class="subtitulo">Nossa Historia</p>
+    </header>
+
+    <main class="galeria">
+      <!-- FOTOS (1 a 5) -->
+      <section class="item">
+        <div class="midia">
+          <img src="Fotos/1.jpeg" alt="Foto 1">
+        </div>
+        <div class="texto">
+          <h2>Título da foto</h2>
+          <p>Escreva aqui o texto sobre essa foto.</p>
+        </div>
+      </section>
+
+      <section class="item">
+        <div class="midia">
+          <img src="Fotos/2.jpeg" alt="Foto 2">
+        </div>
+        <div class="texto">
+          <h2>Título da foto</h2>
+          <p>Escreva aqui o texto sobre essa foto.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- LÓGICA DE VERIFICAÇÃO DA SENHA -->
+  <script>
+    // DEFINA A SENHA DESEJADA AQUI:
+    const SENHA_CORRETA = "1234";
+
+    const formLogin = document.getElementById('form-login');
+    const telaLogin = document.getElementById('tela-login');
+    const conteudoSite = document.getElementById('conteudo-site');
+    const mensagemErro = document.getElementById('mensagem-erro');
+
+    // Verifica se já fez login nesta sessão
+    if (sessionStorage.getItem('logado') === 'true') {
+      mostrarSite();
+    }
+
+    formLogin.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const senhaInput = document.getElementById('senha').value;
+
+      if (senhaInput === SENHA_CORRETA) {
+        sessionStorage.setItem('logado', 'true');
+        mostrarSite();
+      } else {
+        mensagemErro.style.display = 'block';
+      }
+    });
+
+    function mostrarSite() {
+      telaLogin.classList.add('escondido');
+      conteudoSite.classList.remove('escondido');
+    }
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossos momentos - Feliz um ano de namoro</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 

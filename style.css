@@ -15,11 +15,16 @@
 }
 
 body {
-  background: var(--cor-fundo);
+  background-image: url("TESTE.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
   color: var(--cor-texto);
   font-family: var(--fonte-texto);
   line-height: 1.6;
-}
+  min-height: 100vh;
+  
 
 /* ====== CABEÇALHO ====== */
 .topo {

@@ -16,7 +16,7 @@
 
 body {
   background-color: var(--cor-fundo);
-  background-image: url("Fotos/TESTE.jpeg");
+  background-image: url("Fotos/TESTE.jpg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;

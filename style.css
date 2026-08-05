@@ -27,6 +27,73 @@ body {
   min-height: 100vh;
 }
 
+/* ====== REGRA PRINCIPAL PARA OCULTAR CONTEÚDO ====== */
+.escondido {
+  display: none !important;
+}
+
+/* ====== TELA DE LOGIN ====== */
+.login-container {
+  max-width: 380px;
+  margin: 100px auto;
+  padding: 2.5rem 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(28, 43, 46, 0.2);
+  text-align: center;
+}
+
+.login-container h2 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-texto);
+  margin-bottom: 0.8rem;
+}
+
+.login-container p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.login-container input:focus {
+  border-color: var(--cor-destaque);
+}
+
+.login-container button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: var(--cor-destaque);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-container button:hover {
+  filter: brightness(0.9);
+}
+
+#mensagem-erro {
+  color: #d9534f;
+  font-size: 0.85rem;
+  margin-top: 0.8rem;
+  display: none;
+}
+
 /* ====== CABEÇALHO ====== */
 .topo {
   text-align: center;
@@ -107,16 +174,14 @@ body {
   background-color: rgba(245, 242, 234, 0.9);
 }
 
-/* ====== RESPONSIVO (celular) ====== */
+/* ====== RESPONSIVO ====== */
 @media (max-width: 600px) {
   .topo h1 {
     font-size: 2.2rem;
   }
-
   .texto {
     padding: 1.2rem 1.3rem 1.5rem;
   }
-
   .midia img,
   .midia video {
     max-height: 380px;

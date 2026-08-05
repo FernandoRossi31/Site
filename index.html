@@ -6,7 +6,7 @@
   <title>Nossos momentos - Feliz um ano de namoro</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    /* Estilos simples para a tela de login */
+    /* Estilos para a tela de login */
     .login-container {
       max-width: 350px;
       margin: 100px auto;
@@ -17,10 +17,7 @@
       text-align: center;
       font-family: sans-serif;
     }
-    .login-container h2 {
-      margin-bottom: 20px;
-      color: #333;
-    }
+    .login-container h2 { margin-bottom: 20px; color: #333; }
     .login-container input {
       width: 100%;
       padding: 12px;
@@ -40,18 +37,11 @@
       cursor: pointer;
       margin-top: 10px;
     }
-    .login-container button:hover {
-      background-color: #d81b60;
-    }
-    #mensagem-erro {
-      color: red;
-      font-size: 14px;
-      margin-top: 10px;
-      display: none;
-    }
-    .escondido {
-      display: none !important;
-    }
+    .login-container button:hover { background-color: #d81b60; }
+    #mensagem-erro { color: red; font-size: 14px; margin-top: 10px; display: none; }
+    
+    /* Classe para ocultar elementos */
+    .escondido { display: none !important; }
   </style>
 </head>
 <body>
@@ -67,48 +57,151 @@
     <p id="mensagem-erro">Senha incorreta! Tente novamente.</p>
   </div>
 
-  <!-- CONTEÚDO DO SITE (FICA OCULTO ATÉ FAZER LOGIN) -->
+  <!-- CONTEÚDO DO SITE (FICARÁ OCULTO ATÉ FAZER LOGIN) -->
   <div id="conteudo-site" class="escondido">
     <header class="topo">
       <h1>Meu Site</h1>
-      <p class="subtitulo">Nossa Historia</p>
+      <p class="subtitulo">Nossa História</p>
     </header>
 
     <main class="galeria">
       <!-- FOTOS (1 a 5) -->
       <section class="item">
-        <div class="midia">
-          <img src="Fotos/1.jpeg" alt="Foto 1">
-        </div>
-        <div class="texto">
-          <h2>Título da foto</h2>
-          <p>Escreva aqui o texto sobre essa foto.</p>
-        </div>
+        <div class="midia"><img src="Fotos/1.jpeg" alt="Foto 1"></div>
+        <div class="texto"><h2>Título da foto</h2><p>Escreva aqui o texto sobre essa foto.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia"><img src="Fotos/2.jpeg" alt="Foto 2"></div>
+        <div class="texto"><h2>Título da foto</h2><p>Escreva aqui o texto sobre essa foto.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia"><img src="Fotos/3.jpeg" alt="Foto 3"></div>
+        <div class="texto"><h2>Título da foto</h2><p>Escreva aqui o texto sobre essa foto.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia"><img src="Fotos/4.jpeg" alt="Foto 4"></div>
+        <div class="texto"><h2>Título da foto</h2><p>Escreva aqui o texto sobre essa foto.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia"><img src="Fotos/5.jpeg" alt="Foto 5"></div>
+        <div class="texto"><h2>Título da foto</h2><p>Escreva aqui o texto sobre essa foto.</p></div>
       </section>
 
+      <!-- VÍDEOS (6 a 16) -->
       <section class="item">
         <div class="midia">
-          <img src="Fotos/2.jpeg" alt="Foto 2">
+          <video controls preload="metadata">
+            <source src="Fotos/6.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
         </div>
-        <div class="texto">
-          <h2>Título da foto</h2>
-          <p>Escreva aqui o texto sobre essa foto.</p>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/7.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
         </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/8.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/9.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/10.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/11.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/12.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/13.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/14.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/15.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
+      </section>
+      <section class="item">
+        <div class="midia">
+          <video controls preload="metadata">
+            <source src="Fotos/16.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+        <div class="texto"><h2>Título do vídeo</h2><p>Escreva aqui o texto sobre esse vídeo.</p></div>
       </section>
     </main>
+
+    <footer class="rodape">
+      <p>&copy; 2026 Meu Site — feito com HTML e CSS</p>
+    </footer>
   </div>
 
   <!-- LÓGICA DE VERIFICAÇÃO DA SENHA -->
   <script>
-    // DEFINA A SENHA DESEJADA AQUI:
     const SENHA_CORRETA = "1234";
-
     const formLogin = document.getElementById('form-login');
     const telaLogin = document.getElementById('tela-login');
     const conteudoSite = document.getElementById('conteudo-site');
     const mensagemErro = document.getElementById('mensagem-erro');
 
-    // Verifica se já fez login nesta sessão
     if (sessionStorage.getItem('logado') === 'true') {
       mostrarSite();
     }
@@ -116,7 +209,7 @@
     formLogin.addEventListener('submit', function(e) {
       e.preventDefault();
       const senhaInput = document.getElementById('senha').value;
-
+      
       if (senhaInput === SENHA_CORRETA) {
         sessionStorage.setItem('logado', 'true');
         mostrarSite();
@@ -130,223 +223,5 @@
       conteudoSite.classList.remove('escondido');
     }
   </script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nossos momentos - Feliz um ano de namoro</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <header class="topo">
-    <h1>Meu Site</h1>
-    <p class="subtitulo">Nossa Historia</p>
-  </header>
-
-  <main class="galeria">
-    <!-- FOTOS (1 a 5) -->
-    <section class="item">
-      <div class="midia">
-        <img src="Fotos/1.jpeg" alt="Foto 1">
-      </div>
-      <div class="texto">
-        <h2>Título da foto</h2>
-        <p>Escreva aqui o texto sobre essa foto.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <img src="Fotos/2.jpeg" alt="Foto 2">
-      </div>
-      <div class="texto">
-        <h2>Título da foto</h2>
-        <p>Escreva aqui o texto sobre essa foto.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <img src="Fotos/3.jpeg" alt="Foto 3">
-      </div>
-      <div class="texto">
-        <h2>Título da foto</h2>
-        <p>Escreva aqui o texto sobre essa foto.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <img src="Fotos/4.jpeg" alt="Foto 4">
-      </div>
-      <div class="texto">
-        <h2>Título da foto</h2>
-        <p>Escreva aqui o texto sobre essa foto.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <img src="Fotos/5.jpeg" alt="Foto 5">
-      </div>
-      <div class="texto">
-        <h2>Título da foto</h2>
-        <p>Escreva aqui o texto sobre essa foto.</p>
-      </div>
-    </section>
-
-    <!-- VÍDEOS (6 a 16) -->
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/6.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/7.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/8.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/9.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/10.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/11.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/12.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/13.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/14.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/15.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-
-    <section class="item">
-      <div class="midia">
-        <video controls preload="metadata">
-          <source src="Fotos/16.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo.
-        </video>
-      </div>
-      <div class="texto">
-        <h2>Título do vídeo</h2>
-        <p>Escreva aqui o texto sobre esse vídeo.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="rodape">
-    <p>&copy; 2026 Meu Site — feito com HTML e CSS</p>
-  </footer>
-
 </body>
 </html>

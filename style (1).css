@@ -1,0 +1,109 @@
+/* ====== CORES E FONTES — mude aqui pra personalizar tudo de uma vez ====== */
+:root {
+  --cor-texto: #f0ecd9;
+  --cor-destaque: #e8b84b;
+  --cor-card: rgba(15, 25, 55, 0.55);
+  --fonte-titulo: 'Georgia', 'Times New Roman', serif;
+  --fonte-texto: 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Troque "estrelada.jpg" pelo nome do arquivo que você baixou */
+  background-image: url("TESTE.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: var(--cor-texto);
+  font-family: var(--fonte-texto);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ====== CABEÇALHO ====== */
+.topo {
+  text-align: center;
+  padding: 4rem 1.5rem 3rem;
+  border-bottom: 3px solid var(--cor-destaque);
+  background: rgba(10, 15, 35, 0.35);
+  backdrop-filter: blur(2px);
+}
+
+.topo h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 3rem;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.subtitulo {
+  margin-top: 0.5rem;
+  color: var(--cor-destaque);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+/* ====== GALERIA ====== */
+.galeria {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.item {
+  background: var(--cor-card);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+.midia img,
+.midia video {
+  width: 100%;
+  display: block;
+}
+
+.texto {
+  padding: 1.5rem 2rem 2rem;
+  border-left: 4px solid var(--cor-destaque);
+}
+
+.texto h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+  color: var(--cor-destaque);
+}
+
+.texto p {
+  color: var(--cor-texto);
+}
+
+/* ====== RODAPÉ ====== */
+.rodape {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  color: var(--cor-texto);
+  font-size: 0.85rem;
+  background: rgba(10, 15, 35, 0.35);
+}
+
+/* ====== RESPONSIVO (celular) ====== */
+@media (max-width: 600px) {
+  .topo h1 {
+    font-size: 2.2rem;
+  }
+  .texto {
+    padding: 1.2rem 1.3rem 1.5rem;
+  }
+}
